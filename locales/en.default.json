@@ -476,6 +476,9 @@
           "other": "Some items in your cart don't ship to your location as your firework order is under £150 in value. Please increase your firework order value or remove it from the cart."
         }
       }
+    },
+    "links": {
+      "powered_by_shopify": "Powered by HEXperts and Gunpowder"
     }
   }
 }
