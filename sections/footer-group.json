@@ -18,7 +18,7 @@
           "type": "text",
           "settings": {
             "heading": "Contact Us",
-            "subtext": "<p>Tel: 07513 911572</p><p>Email: whoosh@hexfireworks.co.uk</p>"
+            "subtext": "<p>Tel: <a href=\"tel:+447513911572\">07513 911572</a></p><p>Email: <a href=\"mailto:whoosh@hexfireworks.co.uk\">whoosh@hexfireworks.co.uk</a></p>"
           }
         },
         "footer-0": {
