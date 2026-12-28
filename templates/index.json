@@ -173,6 +173,12 @@
     "e154db25-fb5e-4741-9a01-13aaae6a49ad": {
       "type": "collection-list",
       "blocks": {
+        "featured_collection_rceqGx": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "new-years-eve-collection"
+          }
+        },
         "template--16171362451655__e154db25-fb5e-4741-9a01-13aaae6a49ad-16786220979e0b47d6-0": {
           "type": "featured_collection",
           "settings": {
@@ -247,6 +253,7 @@
         }
       },
       "block_order": [
+        "featured_collection_rceqGx",
         "template--16171362451655__e154db25-fb5e-4741-9a01-13aaae6a49ad-16786220979e0b47d6-0",
         "template--16171362451655__e154db25-fb5e-4741-9a01-13aaae6a49ad-16786220979e0b47d6-2",
         "template--16171362451655__e154db25-fb5e-4741-9a01-13aaae6a49ad-16786220979e0b47d6-1",
