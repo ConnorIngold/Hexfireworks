@@ -275,7 +275,7 @@
       "remove_title": "Remove {{ title }}",
       "subtotal": "Subtotal",
       "new_subtotal": "New subtotal",
-      "note": "NOTES: Please enter any HEXtra delivery instructions or messages to pass on to Team HEX. COLLECTING YOUR ORDER? Please leave a contact telephone number so we can reach you about your collection if necessary.",
+      "note": "NOTES: Please enter any HEXtra delivery instructions or messages to pass on to Team HEX. COLLECTING YOUR ORDER? Please leave a contact telephone number.",
       "checkout": "Check out",
       "empty": "Your cart is empty",
       "cart_error": "There was an error while updating your cart. Please try again.",
