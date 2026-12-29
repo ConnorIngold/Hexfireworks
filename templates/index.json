@@ -391,7 +391,7 @@
           "settings": {
             "heading": "Click and Collect Information",
             "icon": "none",
-            "row_content": "<p>Orders can be placed online and collected from our facility at High Barns Farm.</p><p></p><p></p>",
+            "row_content": "<p>Orders can be placed online and collected from our facility at High Barns Farm.</p>",
             "page": "click-and-collect-service"
           }
         },
